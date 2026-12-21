@@ -72,7 +72,7 @@ Die Funksendeeinheit bekommt ihre Nachrichten vom Broker. Wie sie mit ihm verbun
 | B – entfernt | Pi Zero an einem anderen Ort, per WireGuard über das Internet verbunden | **nein**, VPN braucht Internet an beiden Orten | nur für größere Abdeckung |
 | C – Broker im Rechenzentrum | Mosquitto und Website auf einem gemieteten Server (VPS), Pi 4 und Pi Zero sind Clients | nein, aber Stromausfall zu Hause legt das System nicht lahm | später überlegen |
 
-**Entscheidung offen** (siehe [Roadmap](Roadmap.md)). Bei Variante A entfällt der zweite Pi und das VPN.
+**Entscheidung offen** (siehe [Roadmap](Roadmap)). Bei Variante A entfällt der zweite Pi und das VPN.
 
 ## Ablauf einer Nachricht
 

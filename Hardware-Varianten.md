@@ -1,6 +1,6 @@
 # Hardware-Varianten
 
-Der Pager lässt sich als **Variante C3** (Einzelbauteile) oder als **Variante LilyGO** (fertiges Board mit Modem und Energieverwaltung) bauen. Details je Variante: [Hardware C3](Hardware-C3.md), [Hardware LilyGO](Hardware-LilyGO.md).
+Der Pager lässt sich als **Variante C3** (Einzelbauteile) oder als **Variante LilyGO** (fertiges Board mit Modem und Energieverwaltung) bauen. Details je Variante: [Hardware C3](Hardware-C3), [Hardware LilyGO](Hardware-LilyGO).
 
 Der Pager lässt sich auf zwei Arten bauen. Software, Server, Funksender und die Schaltungen für Motor, LED, Taster und Display sind in beiden gleich. Unterschiedlich sind der Mikrocontroller, das Mobilfunkmodem und die Stromversorgung.
 

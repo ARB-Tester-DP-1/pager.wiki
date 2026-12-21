@@ -33,8 +33,8 @@ Ausführlich mit Windows-Hinweisen und Fehlertabelle: [LOKAL_TESTEN.md](https://
 
 ## B – Den Pager bauen
 
-1. [Hardware-Varianten](Hardware-Varianten.md) lesen und **C3** oder **LilyGO** wählen.
-2. Teile für Phase 1 bestellen ([Einkaufsliste](Einkaufsliste.md)).
+1. [Hardware-Varianten](Hardware-Varianten) lesen und **C3** oder **LilyGO** wählen.
+2. Teile für Phase 1 bestellen ([Einkaufsliste](Einkaufsliste)).
 3. Der Bauanleitung folgen: [C3](https://github.com/ARB-Tester-DP-1/pager/blob/main/docs/ANLEITUNG_C3.md) oder [LilyGO](https://github.com/ARB-Tester-DP-1/pager/blob/main/docs/ANLEITUNG_LILYGO.md).
 
 | Phase | Ergebnis |
@@ -47,6 +47,6 @@ Ausführlich mit Windows-Hinweisen und Fehlertabelle: [LOKAL_TESTEN.md](https://
 
 ## C – Server betreiben
 
-1. Prüfen, ob der Internetanschluss eine öffentliche IPv4-Adresse hat ([Server und Broker](Server-und-Broker.md#erreichbarkeit-aus-dem-internet)).
-2. Mosquitto mit TLS, Benutzern und ACL einrichten ([Server und Broker](Server-und-Broker.md)).
-3. Website hinter Nginx mit HTTPS als systemd-Dienst ([Website](Website.md#betrieb-auf-dem-server)).
+1. Prüfen, ob der Internetanschluss eine öffentliche IPv4-Adresse hat ([Server und Broker](Server-und-Broker#erreichbarkeit-aus-dem-internet)).
+2. Mosquitto mit TLS, Benutzern und ACL einrichten ([Server und Broker](Server-und-Broker)).
+3. Website hinter Nginx mit HTTPS als systemd-Dienst ([Website](Website#betrieb-auf-dem-server)).
