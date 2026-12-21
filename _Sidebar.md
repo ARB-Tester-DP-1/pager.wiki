@@ -1,4 +1,4 @@
-**[🏠 Start](Home)**
+**[Home](Home)**
 
 **Grundlagen**
 - [Architektur](Architektur)
