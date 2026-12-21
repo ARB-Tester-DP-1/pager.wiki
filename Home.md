@@ -42,6 +42,8 @@ flowchart LR
 - [Website](Website) – Funktionen, Konfiguration, Betrieb
 - [Server und Broker](Server-und-Broker) – Mosquitto, TLS, Benutzer
 - [Funkweg 433 MHz](Funk-433-MHz) – Protokoll, Taktung, Funksender
+- [Konzept Mobilfunk](Konzept-Mobilfunk) – SIM, Erreichbarkeit, Datenbudget, Schlafmodi, Testplan
+- [Konzept Funk](Konzept-Funk) – Sendezeit, Link-Budget, Paketformat v2, Testplan
 - [Tests und CI](Tests-und-CI)
 - [Simulator](Simulator) – simulierter Pager zum Testen ohne Hardware
 

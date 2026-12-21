@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[🏠 Start](Home)**
 
 **Grundlagen**
 - [Architektur](Architektur)
@@ -21,6 +21,8 @@
 - [Website](Website)
 - [Server und Broker](Server-und-Broker)
 - [Funk 433 MHz](Funk-433-MHz)
+- [Konzept Mobilfunk](Konzept-Mobilfunk)
+- [Konzept Funk](Konzept-Funk)
 - [Tests und CI](Tests-und-CI)
 - [Simulator](Simulator)
 
